@@ -72,7 +72,7 @@ I am a **results-driven Flutter & Full-Stack Developer** with **3+ years** of pr
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-wahid--portfolio--ivory.vercel.app-00BFFF?style=for-the-badge)](https://wahid-portfolio-ivory.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-wahid--portfolio--ivory.vercel.app-00BFFF?style=for-the-badge)](https://wahid-dev.vercel.app/)
 [![Email](https://img.shields.io/badge/📧_Email-wahidkhahec07%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wahidkhahec07@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Wahid_Khan_Wazir-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/wahidkhanwazir)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/wahidkhanwazir)
